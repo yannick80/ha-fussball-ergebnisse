@@ -1,0 +1,46 @@
+{
+ "team": {
+  "id": "382",
+  "displayName": "Manchester City",
+  "nextEvent": [
+   {
+    "id": "401932185",
+    "date": "2026-12-15T20:00Z",
+    "league": {
+     "name": "English Carabao Cup"
+    },
+    "competitions": [
+     {
+      "venue": {
+       "fullName": "Etihad Stadium"
+      },
+      "competitors": [
+       {
+        "id": "382",
+        "homeAway": "home",
+        "team": {
+         "displayName": "Manchester City"
+        },
+        "winner": false
+       },
+       {
+        "id": "387",
+        "homeAway": "away",
+        "team": {
+         "displayName": "Bradford City"
+        },
+        "winner": false
+       }
+      ],
+      "status": {
+       "type": {
+        "name": "STATUS_SCHEDULED",
+        "completed": false
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

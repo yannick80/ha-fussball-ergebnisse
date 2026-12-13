@@ -1,0 +1,29 @@
+name: Bug report
+description: Wrong or missing result, setup fails, sensors unavailable.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: Please name the team and the match.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fußball-Ergebnisse version
+      description: Shown under Settings > Devices & services > Fußball-Ergebnisse.
+    validations:
+      required: true
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines
+      render: text

@@ -1,0 +1,13 @@
+{
+  "domain": "fussball_ergebnisse",
+  "name": "Fußball-Ergebnisse",
+  "codeowners": ["@yannick80"],
+  "config_flow": true,
+  "documentation": "https://github.com/yannick80/ha-fussball-ergebnisse",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/yannick80/ha-fussball-ergebnisse/issues",
+  "loggers": ["custom_components.fussball_ergebnisse"],
+  "requirements": [],
+  "version": "0.1.0"
+}
