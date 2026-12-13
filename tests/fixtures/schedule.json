@@ -1,0 +1,1155 @@
+{
+ "season": {
+  "year": 2026
+ },
+ "events": [
+  {
+   "id": "401878742",
+   "date": "2026-12-12T17:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "3"
+       }
+      },
+      {
+       "id": "363",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Chelsea"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "3"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915285",
+   "date": "2026-12-08T20:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Spotify Camp Nou"
+     },
+     "competitors": [
+      {
+       "id": "83",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Barcelona"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879214",
+   "date": "2026-12-05T20:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Gtech Community Stadium"
+     },
+     "competitors": [
+      {
+       "id": "337",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Brentford"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879218",
+   "date": "2026-12-02T19:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "357",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Leeds United"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401878753",
+   "date": "2026-11-29T16:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Emirates Stadium"
+     },
+     "competitors": [
+      {
+       "id": "359",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Arsenal"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915379",
+   "date": "2026-11-24T20:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "114",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Napoli"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879233",
+   "date": "2026-11-21T12:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      },
+      {
+       "id": "370",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Fulham"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401878757",
+   "date": "2026-11-07T17:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "The City Ground"
+     },
+     "competitors": [
+      {
+       "id": "393",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Nottingham Forest"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915306",
+   "date": "2026-11-04T20:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Red Bull Arena"
+     },
+     "competitors": [
+      {
+       "id": "11420",
+       "homeAway": "home",
+       "team": {
+        "displayName": "RB Leipzig"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879245",
+   "date": "2026-10-31T15:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      },
+      {
+       "id": "331",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Brighton & Hove Albion"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401921834",
+   "date": "2026-10-28T19:30Z",
+   "league": {
+    "name": "English Carabao Cup"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2",
+        "shootoutScore": 4.0
+       }
+      },
+      {
+       "id": "331",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Brighton & Hove Albion"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2",
+        "shootoutScore": 3.0
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FINAL_PEN",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879256",
+   "date": "2026-10-24T11:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Villa Park"
+     },
+     "competitors": [
+      {
+       "id": "362",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Aston Villa"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915401",
+   "date": "2026-10-20T19:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "5"
+       }
+      },
+      {
+       "id": "887",
+       "homeAway": "away",
+       "team": {
+        "displayName": "AEK Athens"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879259",
+   "date": "2026-10-17T14:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      },
+      {
+       "id": "373",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Ipswich Town"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915407",
+   "date": "2026-10-14T19:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "160",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Paris Saint-Germain"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "4"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879264",
+   "date": "2026-10-11T15:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Anfield"
+     },
+     "competitors": [
+      {
+       "id": "364",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Liverpool"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879272",
+   "date": "2026-09-20T13:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "5"
+       }
+      },
+      {
+       "id": "366",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Sunderland"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "3"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401914260",
+   "date": "2026-09-17T18:30Z",
+   "league": {
+    "name": "English Carabao Cup"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "5"
+       }
+      },
+      {
+       "id": "381",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Norwich City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879278",
+   "date": "2026-09-13T15:30Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Old Trafford"
+     },
+     "competitors": [
+      {
+       "id": "360",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester United"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401915425",
+   "date": "2026-09-08T19:00Z",
+   "league": {
+    "name": "UEFA Champions League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Estádio do Dragão"
+     },
+     "competitors": [
+      {
+       "id": "437",
+       "homeAway": "home",
+       "team": {
+        "displayName": "FC Porto"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879287",
+   "date": "2026-09-05T14:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "1"
+       }
+      },
+      {
+       "id": "388",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Coventry City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879294",
+   "date": "2026-08-28T19:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Selhurst Park"
+     },
+     "competitors": [
+      {
+       "id": "384",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Crystal Palace"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "4"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401879320",
+   "date": "2026-08-23T13:00Z",
+   "league": {
+    "name": "English Premier League"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Etihad Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "2"
+       }
+      },
+      {
+       "id": "349",
+       "homeAway": "away",
+       "team": {
+        "displayName": "AFC Bournemouth"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401875219",
+   "date": "2026-08-16T14:00Z",
+   "league": {
+    "name": "English FA Community Shield"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Principality Stadium"
+     },
+     "competitors": [
+      {
+       "id": "359",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Arsenal"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      },
+      {
+       "id": "382",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "0"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401886560",
+   "date": "2026-08-09T11:00Z",
+   "league": {
+    "name": "Club Friendly"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Seoul World Cup Stadium"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "3"
+       }
+      },
+      {
+       "id": "1068",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Atlético Madrid"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FULL_TIME",
+       "completed": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "401871493",
+   "date": "2026-08-01T11:30Z",
+   "league": {
+    "name": "Club Friendly"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Kai Tak Sports Park"
+     },
+     "competitors": [
+      {
+       "id": "382",
+       "homeAway": "home",
+       "team": {
+        "displayName": "Manchester City"
+       },
+       "winner": false,
+       "score": {
+        "displayValue": "1",
+        "shootoutScore": 1.0
+       }
+      },
+      {
+       "id": "110",
+       "homeAway": "away",
+       "team": {
+        "displayName": "Internazionale"
+       },
+       "winner": true,
+       "score": {
+        "displayValue": "1",
+        "shootoutScore": 3.0
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FINAL_PEN",
+       "completed": true
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "entity": {
+    "sensor": {
+      "last_match": {
+        "default": "mdi:soccer"
+      },
+      "next_match": {
+        "default": "mdi:calendar-clock"
+      }
+    }
+  }
+}

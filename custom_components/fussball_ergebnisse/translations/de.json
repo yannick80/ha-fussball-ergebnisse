@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Verein finden",
+        "description": "Die Liga dient nur dazu, den Verein zu finden. Die Sensoren umfassen alle seine Wettbewerbe.",
+        "data": {
+          "league": "Liga"
+        }
+      },
+      "team": {
+        "title": "Verein auswählen",
+        "data": {
+          "team_id": "Verein"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Die Vereine lassen sich gerade nicht laden. Bitte später noch einmal versuchen."
+    },
+    "abort": {
+      "already_configured": "Dieser Verein ist bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_match": {
+        "name": "Letztes Spiel"
+      },
+      "next_match": {
+        "name": "Nächstes Spiel"
+      }
+    }
+  }
+}
