@@ -6,6 +6,8 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-13
+
 ### Added
 - Two sensors per team: the last match (score, competition, won/draw/lost,
   penalties and extra time) and the next match (kick-off), over all
@@ -13,3 +15,6 @@ uses [Semantic Versioning](https://semver.org/).
 - Setup in the user interface: choose a league, then the team. One entry per
   team.
 - `display` attribute: the match as one line for ESPHome displays.
+
+[Unreleased]: https://github.com/yannick80/ha-fussball-ergebnisse/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/yannick80/ha-fussball-ergebnisse/releases/tag/v0.1.0
